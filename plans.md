@@ -37,6 +37,14 @@ Score:
   description: displays current score
   props:
     - value:number
+StartButton:
+  description: start a game
+  props:
+    - startGame:function
+StopButton:
+  description: stop a game
+  props:
+    - stopGame:function
 Board:
   description: a container of the cards
   props:
