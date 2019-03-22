@@ -17,6 +17,8 @@
 - [reactstrap/reactstrap](https://reactstrap.github.io/)
 - [fkhadra/react-toastify](https://fkhadra.github.io/react-toastify/)
 - [FortAwesome/react-fontawesome](https://github.com/FortAwesome/react-fontawesome)
+- [jest-dom](https://github.com/gnapse/jest-dom)
+- [react-testing-library](https://github.com/kentcdodds/react-testing-library)
 - [etc](https://github.com/mnishiguchi/memory_game_2019/blob/master/package.json)
 
 ## App File Structure
