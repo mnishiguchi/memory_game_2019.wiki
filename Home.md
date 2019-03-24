@@ -1,7 +1,5 @@
 # Memory Game
 
-- as of 20190321143540
-
 ## Overview
 
 - A single React App that is built with React js library (^16.8)
@@ -28,17 +26,18 @@
 ├── assets
 │   └── logo.png
 ├── components
-│   ├── App.js              # App
-│   ├── AppLayout.js        # Presentational component that wraps App's content
-│   ├── Board.js            # Grid of cards
-│   └── Timer.js            # Keeps time
+│   ├── App.js               # App
+│   ├── AppLayout.js         # Presentational component that wraps App's content
+│   ├── Board.js             # Grid of cards
+│   └── Timer.js             # Keeps time
 ├── data
-│   └── availableSymbols.js # Symbols that are used for cards
-├── index.js                # Mounts App on public/index.html
+│   └── availableSymbols.js  # Symbols that are used for cards
+├── index.js                 # Mounts App on public/index.html
 └── lib
-    ├── padNumber.js        # Converts number to 0-padded string
-    ├── shuffleArray.js     # Shuffles array
-    └── useInterval.js      # Custom react hook that handles interval
+    ├── padNumber.js         # Converts number to 0-padded string
+    ├── shuffleArray.js      # Shuffles array
+    ├── useCountdownTimer.js # Custom react hook that counts down
+    └── useInterval.js       # Custom react hook that handles interval
 ```
 
 ## Components
@@ -90,3 +89,4 @@
 - give uuid for each card
 - partial application with flipCard function
 - use setTimeout to make some component rendering human-visible
+- abstract timer logic as a react hook
