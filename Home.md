@@ -65,24 +65,6 @@
 - renders each card based on its properties
 - export a factory function `createCards` that returns an array of shuffled Card objects
 
-### Timer
-
-- represents a countdown timer
-- exposes public functions `count` and `resetCount` to a parent component through `ref`
-- accepts a render prop `renderTime` so that a parent component can determine what to render using the current count value
-
-| props        | data type | description                                                    |
-| ------------ | --------- | -------------------------------------------------------------- |
-| initialCount | number    | initial seconds for the timer                                  |
-| isTicking    | boolean   | true if the timer is ticking                                   |
-| onZero       | function  | callback that is fired when count turns 0                      |
-| renderTime   | function  | render prop that renders current count in the specified format |
-
-| state | data type | description                   |
-| ----- | --------- | ----------------------------- |
-| count | number    | current seconds for the timer |
-
-
 ## Some Problems Solved
 
 - intuitive function names
